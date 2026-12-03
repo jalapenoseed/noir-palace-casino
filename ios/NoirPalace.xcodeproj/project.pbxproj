@@ -1,0 +1,181 @@
+// !$*UTF8*$!
+{
+"archiveVersion" = "1";
+"classes" = {
+};
+"objectVersion" = "56";
+"objects" = {
+"6FCA08A04E332245EC1719C7" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "NoirPalaceApp.swift";
+"sourceTree" = "<group>";
+};
+"A9E4DA3CD6D355EA2AD59889" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "6FCA08A04E332245EC1719C7";
+};
+"28AAD1477D5182D66D4B03B3" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "folder.assetcatalog";
+"path" = "Assets.xcassets";
+"sourceTree" = "<group>";
+};
+"AE9B0B7A3450C42B4528981E" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "28AAD1477D5182D66D4B03B3";
+};
+"A8323A2A9B34AE7E0CBE8181" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "folder";
+"path" = "Web";
+"sourceTree" = "<group>";
+};
+"68E74BA8C4EB9A9B6ABCE4DF" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "A8323A2A9B34AE7E0CBE8181";
+};
+"7D1043473D55BFA90E8530D3" = {
+"isa" = "PBXFileReference";
+"explicitFileType" = "wrapper.application";
+"path" = "NoirPalace.app";
+"sourceTree" = "BUILT_PRODUCTS_DIR";
+};
+"FBDC4F23F93125BBEEAE800C" = {
+"isa" = "PBXGroup";
+"children" = ("7D1043473D55BFA90E8530D3");
+"name" = "Products";
+"sourceTree" = "<group>";
+};
+"A1F13B3BC20A296E08C212BE" = {
+"isa" = "PBXGroup";
+"children" = ("6FCA08A04E332245EC1719C7", "28AAD1477D5182D66D4B03B3", "A8323A2A9B34AE7E0CBE8181");
+"path" = "NoirPalace";
+"sourceTree" = "<group>";
+};
+"B28B7AF69320201D1CF206EB" = {
+"isa" = "PBXGroup";
+"children" = ("A1F13B3BC20A296E08C212BE", "FBDC4F23F93125BBEEAE800C");
+"sourceTree" = "<group>";
+};
+"F27FEDE2220BCD326AEE3E86" = {
+"isa" = "PBXSourcesBuildPhase";
+"buildActionMask" = "2147483647";
+"files" = ("A9E4DA3CD6D355EA2AD59889");
+"runOnlyForDeploymentPostprocessing" = "0";
+};
+"7561BFB015D8F536760CB671" = {
+"isa" = "PBXFrameworksBuildPhase";
+"buildActionMask" = "2147483647";
+"files" = ();
+"runOnlyForDeploymentPostprocessing" = "0";
+};
+"DEE1EBCD105D3D47ADF43ABA" = {
+"isa" = "PBXResourcesBuildPhase";
+"buildActionMask" = "2147483647";
+"files" = ("AE9B0B7A3450C42B4528981E", "68E74BA8C4EB9A9B6ABCE4DF");
+"runOnlyForDeploymentPostprocessing" = "0";
+};
+"89E1FD6268CC0F221A2BE178" = {
+"isa" = "XCBuildConfiguration";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+"SWIFT_VERSION" = "5.0";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+};
+"name" = "Debug";
+};
+"E6DE6C99132752C914FEF632" = {
+"isa" = "XCBuildConfiguration";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+"SWIFT_VERSION" = "5.0";
+"CLANG_ENABLE_MODULES" = "YES";
+};
+"name" = "Release";
+};
+"389E3AB3166B5E85D4DB22E9" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = ("89E1FD6268CC0F221A2BE178", "E6DE6C99132752C914FEF632");
+"defaultConfigurationIsVisible" = "0";
+"defaultConfigurationName" = "Release";
+};
+"7082CC0B6FC1282FCEABD07A" = {
+"isa" = "XCBuildConfiguration";
+"buildSettings" = {
+"PRODUCT_BUNDLE_IDENTIFIER" = "com.jalapenoseed.NoirPalace";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"CODE_SIGN_STYLE" = "Automatic";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"INFOPLIST_KEY_CFBundleDisplayName" = "Noir Palace";
+"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.casino-games";
+"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+"TARGETED_DEVICE_FAMILY" = "1";
+"MARKETING_VERSION" = "1.0";
+"CURRENT_PROJECT_VERSION" = "1";
+"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+};
+"name" = "Debug";
+};
+"639A7CA24D39909E713B47F7" = {
+"isa" = "XCBuildConfiguration";
+"buildSettings" = {
+"PRODUCT_BUNDLE_IDENTIFIER" = "com.jalapenoseed.NoirPalace";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"CODE_SIGN_STYLE" = "Automatic";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"INFOPLIST_KEY_CFBundleDisplayName" = "Noir Palace";
+"INFOPLIST_KEY_LSApplicationCategoryType" = "public.app-category.casino-games";
+"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+"TARGETED_DEVICE_FAMILY" = "1";
+"MARKETING_VERSION" = "1.0";
+"CURRENT_PROJECT_VERSION" = "1";
+"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+};
+"name" = "Release";
+};
+"D7EA9B19BC5DAF32223C3C8B" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = ("7082CC0B6FC1282FCEABD07A", "639A7CA24D39909E713B47F7");
+"defaultConfigurationIsVisible" = "0";
+"defaultConfigurationName" = "Release";
+};
+"0E8A3AD980EC179856012B7E" = {
+"isa" = "PBXNativeTarget";
+"buildConfigurationList" = "D7EA9B19BC5DAF32223C3C8B";
+"buildPhases" = ("F27FEDE2220BCD326AEE3E86", "7561BFB015D8F536760CB671", "DEE1EBCD105D3D47ADF43ABA");
+"buildRules" = ();
+"dependencies" = ();
+"name" = "NoirPalace";
+"productName" = "NoirPalace";
+"productReference" = "7D1043473D55BFA90E8530D3";
+"productType" = "com.apple.product-type.application";
+};
+"98F54143AB4E86B28C3AFEE0" = {
+"isa" = "PBXProject";
+"attributes" = {
+"LastUpgradeCheck" = "1500";
+};
+"buildConfigurationList" = "389E3AB3166B5E85D4DB22E9";
+"compatibilityVersion" = "Xcode 14.0";
+"developmentRegion" = "en";
+"hasScannedForEncodings" = "0";
+"knownRegions" = ("en", "Base");
+"mainGroup" = "B28B7AF69320201D1CF206EB";
+"productRefGroup" = "FBDC4F23F93125BBEEAE800C";
+"projectDirPath" = "";
+"projectRoot" = "";
+"targets" = ("0E8A3AD980EC179856012B7E");
+};
+};
+"rootObject" = "98F54143AB4E86B28C3AFEE0";
+}
